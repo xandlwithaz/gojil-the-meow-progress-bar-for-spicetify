@@ -1,3 +1,0 @@
-.player-controls .playback-progressbar::before { content: ''; width: 45px; height: 45px;
-bottom: calc(100% - 6px); right: 10px; position: absolute; image-rendering: high-quality; 
-background-size: 45px 45px; background-image: url('https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fs3.getstickerpack.com%2Fstorage%2Fuploads%2Fsticker-pack%2Fgojill-the-meow-animated-v4%2Fsticker_3.gif%3F9f02f2e7437fa7f3e0a2970d3ba3b72a&f=1&nofb=1&ipt=2609951a17c6ec37cec334967e2134e9c9f8fb36e83ecb3754d4accded192844&ipo=images'); }                                                 
