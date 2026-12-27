@@ -1,16 +1,14 @@
 # gojil-the-meow-progress-bar-for-spicetify
-a fork made by me; took it from a progress bar snippet from spicetify; bmo
+A custom CSS snippet fork for Spicetify. Original: "BMO Progressbar"
 
 <img width="348" height="142" alt="image" src="https://github.com/user-attachments/assets/84f19215-1897-40ea-ae41-40b766df67b4" />
 
 # instructions
 
 1. Open "snippet.css"
-2. Copy everything inside it
-3. open spotify(with spicetify enabled)
-4. open spicetify marketplace
-5. click "Snippets"
-6. "+Add CSS"
-7. in "custom css" paste what you copied
-8. name it whatever you want!
-9. enjoy!
+2. Copy everything inside
+3. Load Spicetify and open the Marketplace.
+4. In "Snippets" click "+Add CSS"
+5. In "Custom CSS" paste what you copied earlier
+6. Name it whatever you want
+7. Enjoy!
