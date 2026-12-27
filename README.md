@@ -1,5 +1,6 @@
 # gojil-the-meow-progress-bar-for-spicetify
 a fork made by me; took it from a progress bar snippet from spicetify; bmo
+<img width="348" height="142" alt="image" src="https://github.com/user-attachments/assets/84f19215-1897-40ea-ae41-40b766df67b4" />
 
 # instructions
 
